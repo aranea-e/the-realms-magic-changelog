@@ -1,0 +1,33 @@
+table {
+    width: 90%;
+    border-collapse: collapse;
+    background: #ededed;
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #141414;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #cbcbcb;
+    color: #000000;
+}
+
+td:first-child {
+    width: 5%;
+    font-weight: bold;
+}
+
+td ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    columns: 3;
+}
+
+td li {
+    break-inside: avoid;
+}
